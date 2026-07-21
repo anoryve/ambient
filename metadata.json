@@ -1,0 +1,6 @@
+{
+  "name": "Family Album Player",
+  "description": "An interactive full-stack concept electronic music album player capturing family warm moments across five movements throughout the day, featuring procedural audio synthesizers, real environment ambient mixer, and integrated Google Gemini Lyria-3 AI music generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
